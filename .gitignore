@@ -10,6 +10,9 @@ public/vendor/
 .env.*
 !.env.example
 
+# Marketplace release bundle (keep paid Agensi zip out of public Git repo)
+agensi-release/
+
 # Logs & OS metadata
 npm-debug.log*
 yarn-debug.log*
